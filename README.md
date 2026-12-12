@@ -6,5 +6,6 @@
  𓏼 𝐒𝐭𝐲𝐥𝐞𝐬 : 𝐚𝐥𝐥 𝐟𝐚𝐯.・・・・・
  𓏼 𝐅𝐮𝐧𝐧𝐲 𝐣𝐨𝐤𝐞 𝐚𝐛𝐨𝐮𝐭 𝐦𝐞 : 𝐣𝐚𝐤𝐞/𝐜𝐨𝐨𝐥/𝐡𝐨𝐭/𝐬𝐢𝐧𝐠𝐥𝐞/𝐚𝐥𝐩𝐡𝐚/𝐧𝐨𝐧𝐜𝐡𝐚𝐥𝐚𝐧𝐭/𝐞𝐲𝐞𝐬 𝐭𝐮𝐫𝐧 𝐫𝐞𝐝/𝐚𝐧𝐠𝐥𝐞/𝐝𝐞𝐯𝐢𝐥.・・・・・
  𓏼 𝐇𝐨𝐛𝐛𝐲 : 𝐦𝐮𝐬𝐢𝐜 𝐥𝐢𝐬𝐭𝐞𝐧𝐞𝐫𝐬 , 𝐝𝐫𝐚𝐰 , 𝐜𝐫𝐞𝐚𝐭𝐞 𝐬𝐭𝐨𝐫𝐲 𝐥𝐨𝐯𝐞 , 𝐫𝐨𝐥𝐥𝐞𝐫 𝐬𝐤𝐚𝐭𝐢𝐧𝐠 , 𝐞𝐚𝐭 , 𝐯𝐢𝐝𝐞𝐨𝐬 𝐠𝐚𝐦𝐞𝐬.・・・・・
-![image alt](https://github.com/JaydenTiggo/JaydenTiggo/blob/22452007c63790e4de26e2ea0f6782d6a680594a/IMG_3549.jpeg)  사랑해요 , 我爱你 , 愛してます , Anh Yêu Em , I love you , ฉันรักคุณ , Я тебя люблю
+ 사랑해요 , 我爱你 , 愛してます , Anh Yêu Em , I love you , ฉันรักคุณ , Я тебя люблю
+![image alt](https://github.com/JaydenTiggo/JaydenTiggo/blob/22452007c63790e4de26e2ea0f6782d6a680594a/IMG_3549.jpeg)  
 ![image alt](https://github.com/JaydenTiggo/JaydenTiggo/blob/bdd4ffd05a87492fa1a1f6213f550bf31810177a/IMG_3550.jpeg)
