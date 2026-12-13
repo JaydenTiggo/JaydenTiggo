@@ -1,7 +1,7 @@
 ・┆✦ʚ♡ɞ✦ ┆・ ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙ ・┆✦ʚ♡ɞ✦ ┆・<br>ִ🪽་༘࿐𝄞𝄢℘ <br>
 ══════════════════════════════════════════════════
 <br>
- [𝐌𝐲 𝐬𝐡𝐚𝐫𝐞𝐬𝐩𝐨𝐭 𝟐𝟎𝟎𝟎'𝐬](https://www.sharespotapp.com/sync/jaydentiggo?ref=jaydentiggo) 
+ [𝐌𝐲 𝐬𝐡𝐚𝐫𝐞𝐬𝐩𝐨𝐭 𝟐𝟎𝟎𝟎'𝐬](https://www.sharespotapp.com/jaydentiggo) 
  <br>
  
  𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐩𝐚𝐠𝐞𝐬.・・・・・ <br>
