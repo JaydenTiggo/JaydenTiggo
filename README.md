@@ -13,11 +13,19 @@
  𓏼 𝐇𝐨𝐛𝐛𝐲 : 𝐦𝐮𝐬𝐢𝐜 𝐥𝐢𝐬𝐭𝐞𝐧𝐞𝐫𝐬 , 𝐝𝐫𝐚𝐰 , 𝐜𝐫𝐞𝐚𝐭𝐞 𝐬𝐭𝐨𝐫𝐲 𝐥𝐨𝐯𝐞 , 𝐫𝐨𝐥𝐥𝐞𝐫 𝐬𝐤𝐚𝐭𝐢𝐧𝐠 , 𝐞𝐚𝐭 , 𝐯𝐢𝐝𝐞𝐨𝐬 𝐠𝐚𝐦𝐞𝐬.・・・・・ <br>
  사랑해요 , 我爱你 , 愛してます , Anh Yêu Em , I love you , ฉันรักคุณ , Я тебя люблю ⋮ <br>
  <br>
- <p align="left">
-  <a href="https://youtu.be/4m3yyw0YPrU?si=jqTBOS999cPhv8-E">
-    <img src="https://github.com/JaydenTiggo/JaydenTiggo/blob/92f042bddaabd141c1e3731fc330d820b08fac7f/IMG_3561.jpeg" width="250">
-  </a>
-</p>
+ 
+<table>
+  <tr>
+    <td>
+      <a href="https://youtu.be/4m3yyw0YPrU?si=Rr8I7x1lN2FeeMN5">
+        <img src="https://github.com/JaydenTiggo/JaydenTiggo/blob/240db18cbee8de0249fec55d86d345b4cae32d16/IMG_3561.jpeg" width="250">
+      </a>
+    </td>
+    <td>
+      <img src="https://github.com/JaydenTiggo/JaydenTiggo/blob/240db18cbee8de0249fec55d86d345b4cae32d16/IMG_3565.jpeg" width="200">
+    </td>
+  </tr>
+</table>
 <br>
 
  ![image alt](https://github.com/JaydenTiggo/JaydenTiggo/blob/1cf65989a5465bcab9604f1a3ba78636d4725531/B0044FD5-CA67-40AA-B937-53F025E7A6D7.gif)
