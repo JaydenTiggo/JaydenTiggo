@@ -1,7 +1,9 @@
 ・┆✦ʚ♡ɞ✦ ┆・ ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙ ・┆✦ʚ♡ɞ✦ ┆・<br>ִ🪽་༘࿐𝄞𝄢℘ <br>
 ══════════════════════════════════════════════════
 <br>
- [𝐌𝐲 𝐬𝐡𝐚𝐫𝐞𝐬𝐩𝐨𝐭ᴠͥɪͣᴘͫ](https://www.sharespotapp.com/sync/jaydentiggo?ref=jaydentiggo) <br>
+ [𝐌𝐲 𝐬𝐡𝐚𝐫𝐞𝐬𝐩𝐨𝐭 𝟐𝟎𝟎𝟎'𝐬](https://www.sharespotapp.com/sync/jaydentiggo?ref=jaydentiggo) 
+ <br>
+ 
  𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐩𝐚𝐠𝐞𝐬.・・・・・ <br>
  𓏼 𝐍𝐚𝐦𝐞 : 𝐉𝐚𝐲 , 𝐉𝐚𝐲𝐝𝐞𝐧 , 𝐑𝐞.・・・・・ <br>
  𓏼 𝐏𝐫𝐨𝐧𝐨𝐮𝐧𝐜𝐞 : 𝐇𝐞/𝐡𝐢𝐦 , 𝐓𝐡𝐞𝐲/𝐭𝐡𝐞𝐦 , 𝐡𝐞/𝐬𝐡𝐞.・・・・・ <br>
